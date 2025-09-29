@@ -1,0 +1,107 @@
+/* Resetando algumas propriedades para garantir o design consistente */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Fundo geral e fonte */
+  body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e8e8f9; /* Roxo Claro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #444;
+    flex-direction: column;  /* Organiza os elementos verticalmente */
+    text-align: center;  /* Centraliza o texto */
+  }
+  
+  /* Estilo do título */
+  h1 {
+    font-size: 2rem;
+    color: #6a3f8c; /* Roxo Forte */
+    margin-bottom: 30px; /* Aumentei a margem para afastar mais do resto */
+    line-height: 1.3;
+    max-width: 80%; /* Limita a largura para não ficar muito largo */
+  }
+  
+  /* Container principal */
+  .box {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 300px;
+  }
+  
+  /* Input de número */
+  #input {
+    width: 100%;
+    padding: 10px;
+    margin: 15px 0; /* Maior margem para distanciar mais da frase */
+    font-size: 1.2rem;
+    border: 2px solid #6a3f8c; /* Roxo claro para o border */
+    border-radius: 8px;
+    background-color: #f0e8f9;
+    color: #444;
+    transition: border-color 0.3s ease;
+  }
+  
+  /* Foco no input */
+  #input:focus {
+    border-color: #8f5fa5; /* Roxo mais escuro quando em foco */
+    outline: none;
+  }
+  
+  /* Estilo dos botões */
+  button {
+    background-color: #6a3f8c;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 10px;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+  }
+  
+  button:disabled {
+    background-color: #d0b2d9; /* Cor mais suave para o botão desabilitado */
+    cursor: not-allowed;
+  }
+  
+  button:hover:not(:disabled) {
+    background-color: #8f5fa5;
+    transform: scale(1.05);
+  }
+  
+  /* Estilo para o parágrafo de tentativas */
+  #numTentativa {
+    font-size: 1.1rem;
+    color: #444;
+    margin-top: 15px;
+  }
+  
+  /* Estilo do texto de saída (mensagens de acerto, erro) */
+  #output {
+    font-size: 1.2rem;
+    color: #6a3f8c;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  
+  /* Animação de erro e acerto */
+  @keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(-10px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  
+  #output {
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  
